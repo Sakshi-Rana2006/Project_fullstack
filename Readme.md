@@ -54,12 +54,3 @@ Drum Kit Starting Files/
 3. Open `index.html` in your browser.
 4. Click the drum buttons or press the assigned keys to play sounds.
 
-## 📸 Screenshot
-
-Add a screenshot of your project here.
-
-## 👩‍💻 Author
-
-**Sakshi Rana**
-
-GitHub: https://github.com/your-github-username
